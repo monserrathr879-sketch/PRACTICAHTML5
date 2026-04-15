@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML5 Web App</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="logo">
+    <img src="img/html5-logo.png" alt="Logo HTML5">
+    <div>
+      <h1>HTML5</h1>
+      <p>Base del desarrollo web moderno</p>
+    </div>
+  </div>
+
+  <nav class="nav">
+    <a href="#inicio">Inicio</a>
+    <a href="#que-es">¿Qué es?</a>
+    <a href="#estructura">Estructura</a>
+    <a href="#etiquetas">Etiquetas</a>
+    <a href="#semantica">Semántica</a>
+    <a href="#formularios">Formularios</a>
+    <a href="#multimedia">Multimedia</a>
+    <a href="#conclusion">Conclusión</a>
+  </nav>
+</header>
+
+<main>
+
+  <section id="inicio" class="hero">
+    <div class="hero-texto">
+      <span class="badge">Tema de la práctica</span>
+      <h2>Aprendiendo HTML5</h2>
+      <p>
+        Esta página está dedicada a explicar qué es HTML5, su estructura, sus etiquetas
+        y su importancia en el desarrollo web.
+      </p>
+      <a href="#que-es" class="btn">Comenzar</a>
+    </div>
+    <div class="hero-imagen">
+        <div class="hero-imagen">
+</div>
+</section>
+
+<section id="que-es" class="seccion">
+  <article class="card">
+    <h2>¿Qué es HTML5?</h2>
+    <img src="html.jpg" alt="Logo HTML5">
+    <p>
+      HTML5 es la versión más moderna del lenguaje HTML, que se usa para crear la estructura
+       de las páginas web. Es como el “esqueleto” de un sitio, porque permite organizar textos,
+        imágenes, videos, enlaces y botones para que todo se vea ordenado en internet.
+     Sirve para diseñar páginas web más completas e interactivas.
+    </p>
+  </article>
+</section>
+
+<section id="estructura" class="seccion">
+  <article class="card">
+    <h2>Estructura básica de HTML5</h2>
+    <img src="img/estructura.png" alt="Estructura HTML5">
+    <div class="codigo">
+&lt;!DOCTYPE html&gt;
+<p>La función de <!DOCTYPE html> es decirle al navegador que el archivo está hecho en HTML5.
+     Esto ayuda a que la página se muestre correctamente y que todas las etiquetas funcionen bien.</p>
+&lt;html&gt;
+<p>Dentro de ella va todo lo que tendrá el sitio.
+    El <!DOCTYPE html> le dice al navegador que la página está hecha en HTML5,
+     para que la lea bien. La etiqueta <html> es donde empieza toda la página.
+</p>
+&lt;head&gt;
+<p>La etiqueta <head> guarda información que no se ve directamente,
+     como el título de la página o los enlaces de estilos. 
+        </p>
+  &lt;title&gt;Mi página&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+<p>Y la etiqueta <body> es la parte, donde va todo lo visible:
+     textos, imágenes, botones y lo que vemos al entrar a una página.</p>
+&lt;/body&gt;
+&lt;/html&gt;
+    </div>
+    <p>
+      ya todo explicado
+    </p>
+  </article>
+</section>
+
+<section id="etiquetas" class="seccion">
+  <article class="card">
+    <h2>Etiquetas principales</h2>
+    <img src="img/etiquetas.jpg" alt="Etiquetas HTML5">
+    <div class="grid">
+      <div class="mini-card">
+        <div class="grid">
+  <div class="mini-card">
+    <h3>h1 - h6</h3>
+    <p>Los títulos en HTML se hacen con las etiquetas <h1> hasta <h6>. 
+        algunos ejemplos acontinuacion:
+        - <h1>: es el título más importante y grande, como el nombre principal de la página.
+        - <h2>: se usa para subtítulos o temas importantes.
+        - <h3>: para temas más pequeños dentro de un subtítulo.
+        - <h4>, <h5> y <h6>: se usan para apartados más específicos.
+    </p>
+  </div>
+  <div class="mini-card">
+    <h3>p</h3>
+    <p>Sirven para separar ideas o información en bloques de texto,
+         para que sea más fácil leer y entender el contenido.</p>
+  </div>
+  <div class="mini-card">
+    <h3>img</h3>
+    <p>Sirven para que la página se vea más llamativa y para ayudar a entender mejor la información.
+         Por ejemplo, una imagen puede explicar algo más rápido que mucho texto.
+        con la etiqueta <img>. 
+    </p>
+  </div>
+  <div class="mini-card">
+    <h3>a</h3>
+    <p>Los enlaces en HTML se crean con la etiqueta <a>.
+         Su función es conectar una página con otra,
+          o llevar al usuario a otra parte del mismo sitio.</p>
+  </div>
+  <div class="mini-card">
+    <h3>button</h3>
+    <p>Los botones en HTML se crean con la etiqueta <button>.
+         Su función es permitir que el usuario haga una acción al dar clic,
+          como enviar un formulario, abrir otra página o mostrar información.</p>
+  </div>
+  <div class="mini-card">
+    <h3>ul / ol / li</h3>
+    <p>Las listas en HTML sirven para organizar información de forma ordenada y fácil de entender. Se usan para mostrar varios elementos, como pasos, nombres o ideas.
+
+Hay dos tipos principales:
+
+<ul>: lista sin orden, usa viñetas.
+<ol>: lista ordenada, usa números. 
+<li>:esta etiqueta se encuentra adentro para escribir cada elemento.</p>
+  </div>
+</div>
+</article>
+</section>
+
+<section id="semantica" class="seccion">
+  <article class="card">
+    <h2>HTML5 semántico</h2>
+    <img src="img/semantica.png" alt="HTML5 semántico">
+    <div class="grid">
+      <div class="mini-card">
+        <h3>header</h3>
+        <p>La etiqueta <header> en HTML se usa para colocar el encabezado,
+         de una página o de una sección. Ahí normalmente va el título, el logo,
+          el menú o información importante al inicio.</p>
+      </div>
+      <div class="mini-card">
+        <h3>nav</h3>
+        <div class="mini-card">
+  <h3>nav</h3>
+  <p>La navegación es la parte de la página donde están los enlaces o botones
+     que ayudan a moverse entre las secciones del sitio web.
+ Por ejemplo, ahí puede haber opciones como “Inicio”, “Servicios”, “Contacto” o “Galería”,
+  y sirven para que el usuario no se pierda y pueda ir a donde quiere dentro de la página de forma fácil.</p>
+</div>
+<div class="mini-card">
+  <h3>main</h3>
+  <p>Es la parte más importante de la página, donde se muestra la información principal.
+    Aquí puede ir el tema del sitio, textos, imágenes, videos o cualquier cosa que explique de qué trata la página.
+ Es como el “cuerpo” de la página, porque es donde está lo más importante que el usuario quiere ver o leer.</p>
+</div>
+<div class="mini-card">
+  <h3>section</h3>
+  <p>Las secciones son las partes en las que se divide el contenido de una página web para que todo esté ordenado.
+Cada sección trata un tema diferente, por ejemplo: una sección puede ser “productos”, otra “información” y otra “contacto”.
+ Esto ayuda a que la página sea más fácil de leer y entender.</p>
+</div>
+<div class="mini-card">
+  <h3>article</h3>
+  <p>Los artículos son partes del contenido donde se explica una información completa sobre un tema específico.
+Cada artículo puede tener un título, texto, imágenes y a veces enlaces. Sirven para dar información más detallada,
+ dentro de una sección de la página web.</p>
+</div>
+<div class="mini-card">
+  <h3>footer</h3>
+  <p>El pie de página es la parte que está hasta abajo de la página web. Ahí se pone información importante pero secundaria,
+     como derechos de autor, contacto, redes sociales o enlaces rápidos.</p>
+</div>
+</article>
+</section>
+
+<section id="formularios" class="seccion">
+<article class="card">
+  <h2>Formularios en HTML5</h2>
+  <img src="img/formularios.jpg" alt="Formularios HTML5">
+  <p>
+    Formularios en HTML:
+  Los formularios son partes de una página web que sirven para que el usuario pueda escribir y enviar información.
+   Por ejemplo: llenar un registro, iniciar sesión o enviar un mensaje.
+ Se crean con la etiqueta <form>, que es la que contiene todos los elementos del formulario.
+
+Elementos principales de un formulario:
+
+<form>: Es la etiqueta principal. Aquí se coloca todo el formulario.
+<label>: Es un texto que indica qué debe escribir el usuario (por ejemplo: “Nombre” o “Correo”).
+<input>: Es una caja donde el usuario escribe información corta, como nombre, edad o correo.
+<textarea>: Es un área más grande para escribir textos largos, como mensajes o comentarios.
+<select>: Es una lista de opciones para elegir una, por ejemplo: país o grado escolar.
+<button>: Es un botón que sirve para enviar o limpiar el formulario.
+
+</p>
+
+  
+  <form class="demo-form">
+    <label for="nombre">Nombre:</label>
+    <input type="text" id="nombre" placeholder="Ejemplo">
+
+    <label for="correo">Correo:</label>
+    <input type="email" id="correo" placeholder="ejemplo@email.com">
+
+    <input type="email" id="correo" placeholder="ejemplo@email.com">
+
+    <label for="comentario">Comentario:</label>
+    <textarea id="comentario" rows="4" placeholder="Escribe aquí..."></textarea>
+
+    <button type="button">Enviar</button>
+  </form>
+</article>
+</section>
+
+<section id="multimedia" class="seccion">
+<article class="card">
+  <h2>Multimedia en HTML5</h2>
+  <p>
+    HTML5 permite agregar contenido multimedia a las páginas web de una forma sencilla,
+     como imágenes, audio y video, sin necesidad de programas especiales.
+
+Imágenes: Se insertan con la etiqueta <img>. Sirve para mostrar fotos o gráficos dentro de la página.
+Audio: Se usa la etiqueta <audio>, que permite reproducir sonidos o música. Puede tener controles como reproducir, pausar o subir volumen.
+Video: Se inserta con la etiqueta <video>, que permite reproducir videos directamente en la página web con controles como play, pausa y pantalla completa.
+ </p>
+
+  <div class="grid">
+    <div class="mini-card">
+      <h3>Imágenes</h3>
+      <p>La etiqueta <img> se usa para insertar imágenes en una página web. Es una etiqueta que no necesita cierre.</p>
+    </div>
+    <div class="mini-card">
+      <h3>Audio</h3>
+      <p>Se usa la etiqueta <audio>, que permite reproducir sonidos o música. Puede tener controles como reproducir, pausar o subir volumen..</p>
+    </div>
+    <div class="mini-card">
+      <h3>Video</h3>
+      <p>Se inserta con la etiqueta <video>, que permite reproducir videos directamente en la página web con controles como play,
+         pausa y pantalla completa.</p>
+    </div>
+    <div class="mini-card">
+      <h3>Accesibilidad</h3>
+      <p>El atributo alt se usa en la etiqueta <img> para describir la imagen cuando no se puede mostrar o cargar correctamente.</p>
+    </div>
+  </div>
+</article>
+</section>
+
+<section id="conclusion" class="seccion">
+<article class="card">
+  <h2>Conclusión</h2>
+  <p>
+    HTML5 es muy importante en el desarrollo web porque es el lenguaje base que se usa para crear páginas en Internet.
+     Gracias a HTML5 se pueden organizar textos, imágenes, videos, formularios y muchas otras cosas de una forma más moderna y sencilla.
+        ASI COMO SUS PRACTICAS PROFE...</p>
+  <p><strong>Alumno:</strong> MONSERRATH REYES HERNANDEZ</p>
+  <p><strong>Materia:</strong> Desarrollo de Aplicaciones Móviles</p>
+</article>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p>Práctica HTML5 • Submódulo 2</p>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
